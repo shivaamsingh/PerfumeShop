@@ -1,0 +1,71 @@
+/* Advanced dark mode overrides */
+html.dark body {
+	background: linear-gradient(135deg, #18181b 0%, #393E46 100%);
+	color: #f7f7f7;
+	transition: background 0.7s cubic-bezier(0.4,0,0.2,1), color 0.7s cubic-bezier(0.4,0,0.2,1);
+}
+body {
+	transition: background 0.7s cubic-bezier(0.4,0,0.2,1), color 0.7s cubic-bezier(0.4,0,0.2,1);
+}
+html.dark .glass-card,
+html.dark .bg-white,
+html.dark .bg-brand-light-gray {
+	background: rgba(34, 40, 49, 0.95) !important;
+	color: #f7f7f7 !important;
+	border-color: #393E46 !important;
+}
+html.dark .royal-btn {
+	background: linear-gradient(90deg, #393E46 0%, #c09578 100%) !important;
+	color: #fff !important;
+	border: 1px solid #c09578 !important;
+}
+html.dark .gold-text {
+	color: #ffe082 !important;
+	background: none !important;
+	-webkit-text-fill-color: #ffe082 !important;
+}
+html.dark .bg-brand-gold {
+	background-color: #c09578 !important;
+}
+html.dark .text-brand-gold {
+	color: #ffe082 !important;
+}
+html.dark .border-brand-gold {
+	border-color: #ffe082 !important;
+}
+html.dark .bg-white\/80 {
+	background-color: rgba(34, 40, 49, 0.8) !important;
+}
+html.dark .bg-white\/90 {
+	background-color: rgba(34, 40, 49, 0.9) !important;
+}
+html.dark .bg-white\/60 {
+	background-color: rgba(34, 40, 49, 0.6) !important;
+}
+html.dark .bg-white\/70 {
+	background-color: rgba(34, 40, 49, 0.7) !important;
+}
+html.dark .border-gray-200,
+html.dark .border-gray-300 {
+	border-color: #393E46 !important;
+}
+html.dark .text-brand-dark-gray {
+	color: #e0e0e0 !important;
+}
+html.dark .text-gray-700,
+html.dark .text-gray-600,
+html.dark .text-gray-500 {
+	color: #bdbdbd !important;
+}
+html.dark .bg-brand-deep-blue {
+	background-color: #18181b !important;
+}
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;500;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html.dark body {
+	background: linear-gradient(135deg, #18181b 0%, #393E46 100%);
+	color: #f7f7f7;
+}
